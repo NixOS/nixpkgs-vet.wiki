@@ -39,7 +39,7 @@ These checks verify that Nix files in `pkgs/by-name` packages don't reference pa
 | [[NPV-127]] | Absolute path expression in Nix file |
 | [[NPV-128]] | Home-relative path expression in Nix file |
 
-## Package directory structure checks (NPV-140 – NPV-144)
+## Package directory structure checks (NPV-140 – NPV-145)
 
 These checks verify that `pkgs/by-name` package directories have the correct structure.
 
@@ -50,6 +50,7 @@ These checks verify that `pkgs/by-name` package directories have the correct str
 | [[NPV-142]] | Package in wrong shard |
 | [[NPV-143]] | Missing `package.nix` |
 | [[NPV-144]] | `package.nix` is not a file |
+| [[NPV-145]] | Nix file is executable without shebang |
 
 ## Top-level package migration checks (NPV-160 – NPV-163)
 
