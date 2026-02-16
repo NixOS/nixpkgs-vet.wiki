@@ -62,3 +62,11 @@ These checks enforce that top-level packages use `pkgs/by-name` when appropriate
 | [[NPV-161]] | Top-level package moved out of `pkgs/by-name` with custom arguments |
 | [[NPV-162]] | New top-level package should be in `pkgs/by-name` |
 | [[NPV-163]] | New top-level package should be in `pkgs/by-name` (with custom arguments) |
+
+## Nix language style checks (NPV-169)
+
+These checks discourage Nix language patterns that harm readability or break static analysis.
+
+| Code | Description |
+|------|-------------|
+| [[NPV-169]] | Top-level `with` expression may shadow variables |
