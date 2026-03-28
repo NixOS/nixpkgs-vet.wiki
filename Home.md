@@ -50,7 +50,8 @@ These checks verify that `pkgs/by-name` package directories have the correct str
 | [[NPV-142]] | Package in wrong shard |
 | [[NPV-143]] | Missing `package.nix` |
 | [[NPV-144]] | `package.nix` is not a file |
-| [[NPV-145]] | Nix file is executable without shebang |
+| [[NPV-145]] | Nix file is executable but has no shebang |
+| [[NPV-146]] | Nix file has shebang but is not executable |
 
 ## Top-level package migration checks (NPV-160 – NPV-163)
 
