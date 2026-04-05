@@ -71,4 +71,4 @@ These checks discourage Nix language patterns that harm readability or break sta
 | Code | Description |
 |------|-------------|
 | [[NPV-169]] | Top-level `with` expression may shadow variables |
-| [[NPV‐170]] | Useless escape sequences are not allowed |
+| [[NPV-170]] | Useless escape sequences are not allowed |
