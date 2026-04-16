@@ -64,11 +64,16 @@ These checks enforce that top-level packages use `pkgs/by-name` when appropriate
 | [[NPV-162]] | New top-level package should be in `pkgs/by-name` |
 | [[NPV-163]] | New top-level package should be in `pkgs/by-name` (with custom arguments) |
 
-## Nix language style checks (NPV-169 – NPV-170)
+## Nix language and Nixpkgs style checks (NPV-164 – NPV-170)
 
-These checks discourage Nix language patterns that harm readability or break static analysis.
+These checks discourage Nix language and Nixpkgs patterns that harm readability or functionality, or that break static analysis.
 
 | Code | Description |
 |------|-------------|
+| [[NPV-164]] | `strictDeps` must evaluate to `true` for new packages |
+| [[NPV-165]] | `strictDeps` must not regress from `true` to `false` |
+| [[NPV-166]] | `__structuredAttrs` must evaluate to `true` for new packages |
+| [[NPV-167]] | `__structuredAttrs` must not regress from `true` to `false` |
+| NPV-168 | _reserved_ |
 | [[NPV-169]] | Top-level `with` expression may shadow variables |
 | [[NPV-170]] | Useless escape sequences are not allowed |
