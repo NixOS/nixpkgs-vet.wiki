@@ -12,13 +12,13 @@ These checks verify that attributes defined via `pkgs/by-name` are correct.
 |------|-------------|
 | [[NPV-100]] | By-name attribute is undefined |
 | [[NPV-101]] | By-name attribute is not a derivation |
-| [[NPV-102]] | Manual use of `_internalCallByNamePackageFile` |
-| [[NPV-103]] | Cannot determine attribute location |
-| [[NPV-104]] | Non-syntactic override of by-name package |
-| [[NPV-105]] | Override uses wrong `callPackage` variant |
-| [[NPV-106]] | Override has wrong `callPackage` path |
-| [[NPV-107]] | Override has empty second argument |
-| [[NPV-108]] | Override first argument is not a path |
+| [[NPV-102]] | Manual use of `_internalCallByNamePackageFile` — _removed in 0.3.4_ |
+| [[NPV-103]] | Cannot determine attribute location — _removed in 0.3.4_ |
+| [[NPV-104]] | Non-syntactic override of by-name package — _removed in 0.3.4_ |
+| [[NPV-105]] | Override uses wrong `callPackage` variant — _removed in 0.3.4_ |
+| [[NPV-106]] | Override has wrong `callPackage` path — _removed in 0.3.4_ |
+| [[NPV-107]] | Override has empty second argument — _removed in 0.3.4_ |
+| [[NPV-108]] | Override first argument is not a path — _removed in 0.3.4_ |
 | [[NPV-109]] | Shard is not a directory |
 | [[NPV-110]] | Invalid shard directory name |
 | [[NPV-111]] | Case-sensitive duplicate package directories |
@@ -60,9 +60,9 @@ These checks enforce that top-level packages use `pkgs/by-name` when appropriate
 | Code | Description |
 |------|-------------|
 | [[NPV-160]] | Top-level package moved out of `pkgs/by-name` |
-| [[NPV-161]] | Top-level package moved out of `pkgs/by-name` with custom arguments |
+| [[NPV-161]] | Top-level package moved out of `pkgs/by-name` with custom arguments — _removed in 0.3.4_ |
 | [[NPV-162]] | New top-level package should be in `pkgs/by-name` |
-| [[NPV-163]] | New top-level package should be in `pkgs/by-name` (with custom arguments) |
+| [[NPV-163]] | New top-level package should be in `pkgs/by-name` (with custom arguments) — _removed in 0.3.4_ |
 
 ## Nix language and Nixpkgs style checks (NPV-164 – NPV-170)
 
