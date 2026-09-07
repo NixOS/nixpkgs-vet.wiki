@@ -55,7 +55,7 @@ These checks enforce that top-level packages use `pkgs/by-name` when appropriate
 | [[NPV-160]] | Top-level package moved out of `pkgs/by-name` |
 | [[NPV-162]] | New top-level package should be in `pkgs/by-name` |
 
-## Nix language and Nixpkgs style checks (NPV-164 – NPV-170)
+## Nix language and Nixpkgs style checks (NPV-164 – NPV-171)
 
 These checks discourage Nix language and Nixpkgs patterns that harm readability or functionality, or that break static analysis.
 
