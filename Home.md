@@ -68,6 +68,7 @@ These checks discourage Nix language and Nixpkgs patterns that harm readability 
 | NPV-168 | _reserved_ |
 | [[NPV-169]] | Top-level `with` expression may shadow variables |
 | [[NPV-170]] | Useless escape sequences are not allowed |
+| [[NPV-171]] | Use of lib.optional with a list is not allowed |
 
 ## Removed checks
 
