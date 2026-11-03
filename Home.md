@@ -55,7 +55,7 @@ These checks enforce that top-level packages use `pkgs/by-name` when appropriate
 | [[NPV-160]] | Top-level package moved out of `pkgs/by-name` |
 | [[NPV-162]] | New top-level package should be in `pkgs/by-name` |
 
-## Nix language and Nixpkgs style checks (NPV-164 – NPV-171)
+## Nix language and Nixpkgs style checks (NPV-164 – NPV-174)
 
 These checks discourage Nix language and Nixpkgs patterns that harm readability or functionality, or that break static analysis.
 
@@ -66,9 +66,10 @@ These checks discourage Nix language and Nixpkgs patterns that harm readability 
 | [[NPV-166]] | `__structuredAttrs` must evaluate to `true` for new packages |
 | [[NPV-167]] | `__structuredAttrs` must not regress from `true` to `false` |
 | NPV-168 | _reserved_ |
-| [[NPV-169]] | Top-level `with` expression may shadow variables |
+| NPV-169 | _reserved_ |
 | [[NPV-170]] | Useless escape sequences are not allowed |
 | [[NPV-171]] | Use of lib.optional with a list is not allowed |
+| [[NPV-174]] | Top-level `with` expression may shadow variables |
 
 ## Removed checks
 
