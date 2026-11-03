@@ -65,8 +65,8 @@ These checks discourage Nix language and Nixpkgs patterns that harm readability 
 | [[NPV-165]] | `strictDeps` must not regress from `true` to `false` |
 | [[NPV-166]] | `__structuredAttrs` must evaluate to `true` for new packages |
 | [[NPV-167]] | `__structuredAttrs` must not regress from `true` to `false` |
-| NPV-168 | _reserved_ |
-| NPV-169 | _reserved_ |
+| [[NPV-168]] | `meta.license` must not be a list for new packages |
+| [[NPV-169]] | `meta.license` must not regress to a list |
 | [[NPV-170]] | Useless escape sequences are not allowed |
 | [[NPV-171]] | Use of lib.optional with a list is not allowed |
 | [[NPV-174]] | Top-level `with` expression may shadow variables |
