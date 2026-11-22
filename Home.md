@@ -72,7 +72,6 @@ These checks discourage Nix language and Nixpkgs patterns that harm readability 
 | [[NPV-174]] | Top-level `with` expression may shadow variables |
 | [[NPV-175]] | `*FlagsArray` uses must not be added with `__structuredAttrs = true` |
 | [[NPV-176]] | `dontCargoUseSystemLibs` must not regress to `true` |
-| [[NPV-177]] | `dontCargoUseSystemLibs` must not be set to `true` in new packages |
 
 ## Removed checks
 
